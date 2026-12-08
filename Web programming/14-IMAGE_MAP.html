@@ -1,0 +1,29 @@
+<html>
+<head>
+<title>Image Map</title>
+</head>
+<body>
+	<h1>IMAGE MAP</h1>
+	<p>Click on different areas of the image:</p>
+	<img src="/home/s1mcabatch1/Pictures/house.jpeg" usemap="#mymap" width="600" height="400">
+	<map name="mymap">
+	<area shape="rect" coords="0,0,100,100" href="#" onclick="showinfo('Greenary','/home/s1mcabatch1/Pictures/greenary.png')">
+	<area shape="circle" coords="150,150,40" href="#" onclick="showinfo('Roof Area','/home/s1mcabatch1/Pictures/roof.png')">
+	<area shape="poly" coords="100,200,100,250,200,200,200,250" href="#" onclick="showinfo('Window','/home/s1mcabatch1/Pictures/window1.png')">
+	</map>
+	<h2>Information</h2>
+	<p id="info">Click a mapped area to display information.</p>
+	<img id="clicked-image" src="" style="display:none; width:200px; height:200px; border:1px solid #ccc; margin-top:10px;">
+
+	<script>
+	function showinfo(message, imagePath){
+		event.preventDefault(); 
+		var targetImg = document.getElementById("clicked-image");
+		targetImg.src = imagePath;
+		targetImg.style.display = "block";
+		document.getElementById("info").innerHTML = message;
+	}
+	</script>
+</body>
+</html>
+
