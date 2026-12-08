@@ -1,0 +1,59 @@
+<html>
+<head>
+<title>Student Registartion Form</title>
+</head>
+<body>
+	<h1><center>STUDENT REGISTRATION FORM</center></h1><br>
+	<form style="line-height:3.5;" action="" method="POST" >
+		<b><label>Student Name:</label></b>
+		<input type="text" name="studentname">
+	<br>
+		<b><label>Gender:</label></b>
+		<input type="radio" name="gender" value="male">Male
+		<input type="radio" name="gender" value="female">Female
+	<br>
+		<b><label>DOB:</label></b>
+		<input type="date" name="date">
+	<br>
+		<b><label>Email Id:</label></b>
+		<input type="email" name="email" placeholder="abc@gamil.com">
+	<br>
+		<b><label>Phone No:</label></b>
+		<input type="tel" name="phone" minlength="10" maxlength="10">
+	<br>
+		<b><label>Address:</label></b>
+		<textarea id="address" name="address" rows="4" cols="30"></textarea>
+	<br>
+		<b><label>Academic Qualification::</label></b>
+		<select name="course">
+		<option value=""> --select--</option>
+		<option value="sslc">SSLC</option>
+		<option value="plustwo">Plus Two</option>
+		<option value="ug">Undergraduate</option>
+		</select>
+	<br>
+		<b><label>Course:</label></b>
+		<select name="course">
+		<option value=""> -- Choose a Course --</option>
+		<option value="btech">BTech</option>
+		<option value="MTech">MTech</option>
+		<option value="MCA">MCA</option>
+		</select>
+	<br>
+		<b><label>Date of TC:</label></b>
+		<input type="date" name="date">
+	<br>
+		<b><label>Password:</label></b>
+		<input type="password" name="user_password" minlength="8" maxlength="20">
+	<br>
+	 	<b><label for="confirm_password">Retype Password:</label></b>
+            	<input type="password" id="confirm_password" name="confirm_password" minlength="8" maxlength="20" required>
+        <br>
+		<b><label>File Upload:</label></b>
+		<input type="file" name="fileupload">
+	<br>
+		<b><a href="login.html"><input type="button" value="Submit" style="font-size:18px;"></a>
+        	<input type="button" value="Reset" style="font-size:18px;"></b>
+        </form>
+</body>
+</html>
